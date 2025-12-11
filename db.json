@@ -1,0 +1,34 @@
+{
+  "posts": [
+    {
+      "id": "5680",
+      "title": "update",
+      "body": "new post"
+    },
+    {
+      "id": "4009",
+      "title": "elena",
+      "body": "frffrfrf"
+    },
+    {
+      "id": "39d7",
+      "title": "lalala",
+      "body": "dcdcdcd"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": null
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": null
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
